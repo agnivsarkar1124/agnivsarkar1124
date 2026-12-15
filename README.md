@@ -47,6 +47,15 @@ Desktop chess app with real-time human vs. computer gameplay, full FIDE rule val
 
 [View Repo →](https://github.com/agnivsarkar1124/ChessEngine)
 
+<details>
+  <summary><b>Hawkes Order Book Simulator</b> - click to expand</summary>
+  • Engineered a price-time priority limit order book simulator in Python (~25K trades/sec) using a heap-indexed matching engine with lazy cancellation, verified via 17 unit tests and a 30K-operation invariant fuzz test.
+• Modeled order flow via a bivariate Hawkes process with jump-diffusion news shocks and inventory-skewed market makers, reproducing fat-tailed returns (mean excess kurtosis 6.3) and volatility clustering (0.24 lag-1 ACF of |r|) across 10 seeds while keeping midprice within 1.6 ticks of fundamental value.
+• Quantified queue-priority execution risk across ~4,000 passive probe orders per simulation: fill probability dropped from 98% (front of queue) to 88% (back of queue), while median time-to-fill increased from 3 to 25 steps.
+
+**Stack:**  Python · Matplotlib · Stochastic Processes · Market Microstructure
+</details>
+
 </details>
 
 <details>
