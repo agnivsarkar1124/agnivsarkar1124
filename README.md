@@ -45,6 +45,8 @@ Desktop chess app with real-time human vs. computer gameplay, full FIDE rule val
 
 **Stack:** Java · Swing · Object-Oriented Design
 
+[View Repo →](https://github.com/agnivsarkar1124/ChessEngine)
+
 </details>
 
 <details>
@@ -62,6 +64,8 @@ peak and asymmetric falloff.
 
 **Stack:** JavaScript · PyTorch · Computer Vision
 
+[View Repo →](https://github.com/agnivsarkar1124/walk-forecast)
+
 </details>
 
 <details>
@@ -74,6 +78,9 @@ vs. 67.7% for an Elo baseline on 381 held-out matches.
 fully verified reports over 50 queries.
 • Designed a serving layer with Redis caching and PostgreSQL model persistence: 0.19 ms median cached response (vs. 8.4 ms uncached)
 and 0.1 s cold starts.
+
+**Stack:** Python · LangChain · LangGraph · scikit-learn · FastAPI · Redis · PostgreSQL
+[View Repo →](https://github.com/agnivsarkar1124/us-open-ml-pipeline)
 </details>
 
 ---
