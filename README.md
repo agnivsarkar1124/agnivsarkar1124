@@ -25,9 +25,13 @@
 <summary><b>🎵 Song Mood Explorer</b> — click to expand</summary>
 <br>
 
-Interactive dashboard classifying songs into emotional categories from lyrics alone. Combines VADER sentiment scoring, NRC emotion lexicon analysis, and TF-IDF content similarity — with classification targets calibrated using percentile analysis across 150+ real songs, not guessed thresholds.
+Built a mood-based song recommender in Python combining transformer-embedding semantic search over lyrics with sentiment analysis.
+Implemented RAG explanations through the Anthropic API, grounded in retrieved lyric excerpts and match scores.
+Developed a weighted ridge regression ranker over 32 features and interaction terms, raising top-5 NDCG from 0.62 to 0.84 on a
+simulated-listener benchmark.
+Trained a Keras Wide & Deep ranker, reaching 0.86 top-5 NDCG and 72% top-5 precision on the simulated-listener benchmark.
 
-**Stack:** Python · Streamlit · Genius API · scikit-learn · NLP
+**Stack:** Python · RAG · Semantic Search · Keras · scikit-learn · NLP
 
 [View Repo →](https://github.com/agnivsarkar1124/song-mood-explorer)
 
@@ -44,23 +48,32 @@ Desktop chess app with real-time human vs. computer gameplay, full FIDE rule val
 </details>
 
 <details>
-<summary><b>🖥️ chArm-v5 CPU Emulator</b> — click to expand</summary>
+<summary><b>🚶 Walk Forecast : Campus Shade Routing </b> — click to expand</summary>
 <br>
 
-Cycle-accurate ARM-like CPU emulator supporting instruction execution, register management, and memory operations, with cache simulation using LRU replacement and write-back policies.
+• Segmented tree canopy from 4-band aerial imagery using a PyTorch U-Net trained on lidar-derived labels, reaching 0.756 IoU on held-out
+campus tiles against 0.609 for an NDVI baseline.
+• Built shade-aware pedestrian routing by casting sun-position rays against 18,500 building footprints and a 2 m canopy height grid, then
+running Dijkstra over a 681 km OpenStreetMap walkway graph.
+• Built a from-scratch comfort model with hand-derived backpropagation, Adam, and L2 regularization, cutting mean absolute rating
+error from 22.1 to 8.2 points against a mean-prediction baseline on 20 synthetic ratings.
+• Implemented per-user model selection via 5-fold cross-validation between the network and a parametric curve with a learned temperature
+peak and asymmetric falloff.
 
-**Stack:** C · Computer Architecture
+**Stack:** JavaScript · PyTorch · Computer Vision
 
 </details>
 
 <details>
-<summary><b>🚶 Personalized Walk Forecasting System</b> — click to expand</summary>
-<br>
-
-Predictive app delivering customized outdoor walking comfort forecasts from ~43,000+ hourly climate data points, powered by a feedforward neural network built from scratch with manual backpropagation.
-
-**Stack:** JavaScript · Machine Learning
-
+<summary><b> US Open Match Analytics Engine</b> - click to expand</summary>
+• Built a LangGraph agent that answers natural-language match queries through API retrieval, correctly identifying players in all 50 test
+queries, including misspelled names.
+• Built a logistic regression and gradient boosting ensemble over 13 leakage-free features from 45K ATP matches, reaching 69.3% accuracy
+vs. 67.7% for an Elo baseline on 381 held-out matches.
+• Implemented a grounding check that validates every reported statistic against API data and regenerates failed reports, yielding 94%
+fully verified reports over 50 queries.
+• Designed a serving layer with Redis caching and PostgreSQL model persistence: 0.19 ms median cached response (vs. 8.4 ms uncached)
+and 0.1 s cold starts.
 </details>
 
 ---
